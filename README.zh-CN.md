@@ -4,7 +4,7 @@
   <img src="./assets/brand/ai-playwright-brand-hero.png" alt="AI Playwright - AI 驱动的 Playwright UI 自动化框架" width="100%" />
 </p>
 
-[![CI](https://github.com/liyanqing90/ai-playwright-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/liyanqing90/ai-playwright-framework/actions/workflows/ci.yml)
+[![CI](https://github.com/qingye-lab/ai-playwright-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/qingye-lab/ai-playwright-framework/actions/workflows/ci.yml)
 
 [![Python](https://img.shields.io/badge/python-3.12%20%7C%203.13%20%7C%203.14-blue)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green)](LICENSE)
@@ -74,7 +74,7 @@ AI Playwright 将这两件事分离：
 ### 从源码运行
 
 ```bash
-git clone https://github.com/liyanqing90/ai-playwright-framework.git
+git clone https://github.com/qingye-lab/ai-playwright-framework.git
 cd ai-playwright-framework
 
 uv sync
@@ -503,7 +503,7 @@ AI Playwright 使用 [Apache License 2.0](./LICENSE) 开源。你可以商用、
 - [LICENSE](./LICENSE)
 - [NOTICE](./NOTICE)
 - 项目名称 `AI Playwright`
-- 原始仓库链接 `https://github.com/liyanqing90/ai-playwright-framework`
+- 原始仓库链接 `https://github.com/qingye-lab/ai-playwright-framework`
 
 ## 排查问题
 

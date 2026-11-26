@@ -4,7 +4,7 @@
   <img src="./assets/brand/ai-playwright-brand-hero.png" alt="AI Playwright - AI-powered Playwright UI automation" width="100%" />
 </p>
 
-[![CI](https://github.com/liyanqing90/ai-playwright-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/liyanqing90/ai-playwright-framework/actions/workflows/ci.yml)
+[![CI](https://github.com/qingye-lab/ai-playwright-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/qingye-lab/ai-playwright-framework/actions/workflows/ci.yml)
 
 [![Python](https://img.shields.io/badge/python-3.12%20%7C%203.13%20%7C%203.14-blue)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green)](LICENSE)
@@ -87,7 +87,7 @@ Click a preview to open the MP4 demo.
 ### From Source
 
 ```bash
-git clone https://github.com/liyanqing90/ai-playwright-framework.git
+git clone https://github.com/qingye-lab/ai-playwright-framework.git
 cd ai-playwright-framework
 
 uv sync
@@ -532,7 +532,7 @@ When redistributing or publishing derivative works based on this project, keep:
 - [LICENSE](./LICENSE)
 - [NOTICE](./NOTICE)
 - Project name `AI Playwright`
-- Original repository link `https://github.com/liyanqing90/ai-playwright-framework`
+- Original repository link `https://github.com/qingye-lab/ai-playwright-framework`
 
 ## Troubleshooting
 
